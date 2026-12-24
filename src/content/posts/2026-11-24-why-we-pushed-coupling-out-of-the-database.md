@@ -42,6 +42,8 @@ A database diagram shows relationships. Foreign keys are helpful because at leas
 
 There are also relationships that the diagram does not show. If a column in one table has the value `2`, a column in another table must not have the value `A`. Perhaps a handler enforces that rule. Perhaps several handlers each enforce part of it. Perhaps it is something you learn after breaking production once.
 
+![Declared foreign keys connect Orders to OrderLines and Deliveries, while a hidden business rule forbids Deliveries.Mode A when Orders.State is 2. The foreign key can be valid even when that combination breaks the rule.](/images/2026/why-we-pushed-coupling-out-of-the-database/hidden-database-coupling.png)
+
 The dependency exists whether the database declares it or not.
 
 Now imagine years of those rules accumulating around a shared model. To change one value safely, you need to understand what it means elsewhere. To retrieve something useful, you need to reconstruct it from a collection of tables that were designed around everyone who ever needed a piece of it.
