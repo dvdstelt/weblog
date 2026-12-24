@@ -19,7 +19,7 @@ The customer opens a beer (on the website, not an actual beer), looks at the pri
 
 Who should implement that?
 
-In [the first implementation post](/2026/11/03/one-product-page-three-services/), we established that Finance owns pricing. Its composition component supplies the price and discount. Catalog supplies the beer's description and available stock, while Marketing supplies its rating. [The next post](/2026/11/04/composing-product-lists-with-servicecomposer/) brought those contributions together for a list of beers.
+In [the first implementation post](/2026/11/03/one-product-page-three-services/), we implemented Finance with its pricing. Its composition component supplies the price and discount. Catalog supplies the beer's description and available stock, while Marketing supplies its rating. [The next post](/2026/11/04/composing-product-lists-with-servicecomposer/) brought those contributions together for a list of beers.
 
 But the customer does not read our JSON. Someone still has to turn those contributions into a page.
 
