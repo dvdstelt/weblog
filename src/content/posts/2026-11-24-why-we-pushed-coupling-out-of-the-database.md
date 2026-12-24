@@ -102,6 +102,16 @@ I still need to decide who owns the behavior and review whether the implementati
 
 The useful lesson from OmNomNom is not that you must adopt every component we created. It is to understand where you stop, and what knowledge gets coupled together beyond that point. Even when I stopped before microviews, getting that coupling out of the database and the underlying business models was already a substantial improvement.
 
+## AI benefits from clearer boundaries too
+
+AI can make the extra components easier to build. Clear boundaries can also make the system easier for AI to work on. Generating code quickly does not remove a hidden dependency. A change still needs to respect the rules, including the ones buried somewhere unexpected.
+
+Consider a change to Finance's discount presentation. The agent needs Finance's pricing behavior, its UI component, and the relevant contracts. It should not need Catalog's stock rules or Marketing's ranking logic. Putting those responsibilities in separate folders only helps if the implementation respects that separation.
+
+That gives the agent a clearer scope, makes focused verification easier, and helps a human reviewer judge whether the change belongs where it was made. It can also reduce the context the agent needs to gather and potentially the tokens used for a local change. Actual savings depend on the task and tools.
+
+The goal is sufficient relevant context. Anthropic's [context-engineering guidance](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) makes that distinction too. A change spanning checkout still needs the contracts and coordination between boundaries. Smaller responsibilities help us make those dependencies explicit; they do not make integration work disappear.
+
 ## You do not need to be Amazon
 
 I once heard someone say that this kind of architecture is only necessary for websites the size of Amazon. I sincerely disagree.
