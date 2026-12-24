@@ -3,7 +3,7 @@ id: 20261105
 author: Dennis van der Stelt
 title: Service boundaries in the UI
 description: Finance owns the price, including how it is presented. Following OmNomNom's composed response into its Svelte components shows where business ownership ends and the website shell begins.
-pubDate: '2026-11-05T01:00:00'
+pubDate: '2026-12-24T01:00:00'
 image: /images/2026/service-boundaries-in-the-ui.png
 topic: omnomnom
 sources:
