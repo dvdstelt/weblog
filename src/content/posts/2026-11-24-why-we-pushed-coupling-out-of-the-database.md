@@ -72,6 +72,8 @@ The gateway hosts that cooperation through ServiceComposer. It does not contain 
 
 This is what I mean by pushing coupling up. The services still have relationships and contracts. But we bring their contributions together near the point where someone needs them, while keeping the business knowledge behind those contributions with its owner.
 
+![Hidden dependencies in a shared schema give way to vertical Catalog, Finance, and Marketing boundaries, each owning its schema, rules, composition, and UI. Their contributions meet in Branding's product page through explicit bindings and contracts.](/images/2026/why-we-pushed-coupling-out-of-the-database/push-coupling-up.png)
+
 ## All the way into the UI
 
 In [the previous post](/2026/11/05/service-boundaries-in-the-ui/), we continued into the browser. Finance supplied the price component, Marketing the rating component, and Catalog the description and stock components. Branding arranged and bound those components into a page.
