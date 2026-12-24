@@ -76,7 +76,7 @@ This is what I mean by pushing coupling up. The services still have relationship
 
 ## All the way into the UI
 
-In [the previous post](/2026/11/05/service-boundaries-in-the-ui/), we continued into the browser. Finance supplied the price component, Marketing the rating component, and Catalog the description and stock components. Branding arranged and bound those components into a page.
+In [the previous post](/2026/12/24/service-boundaries-in-the-ui/), we continued into the browser. Finance supplied the price component, Marketing the rating component, and Catalog the description and stock components. Branding arranged and bound those components into a page.
 
 That last step matters. Otherwise we could separate everything on the backend and then put all the knowledge back together in a frontend that understands everybody's rules.
 
